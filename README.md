@@ -6,7 +6,7 @@
 
 ## Olá, eu sou o Giovane 👋
 
-Trabalho na Kaspper desde março de 2025. Lá participei de dois projetos já finalizados: o **Parabank**, um produto bancário com app e internet banking, e uma plataforma de contratação com IA. No Parabank, fiz telas em **React** e **Flutter** e participei do back-end, com **APIs REST**.
+Sou desenvolvedor na Kaspper, empresa que trabalha com projetos de vários tipos. Com a equipe, já desenvolvi o **Parabank**, um produto bancário com app e internet banking, e uma plataforma de contratação com IA, os dois finalizados. No Parabank, fiz telas em **React** e **Flutter** e participei do back-end, com **APIs REST**.
 
 Antes disso passei por DevOps, suporte e redes. Curso Sistemas para Internet na UniCesumar e fiz o técnico em Desenvolvimento de Sistemas na ETEC, onde fui eleito **melhor aluno** e ganhei bolsa integral de intercâmbio em Londres.
 
