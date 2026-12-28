@@ -18,15 +18,27 @@ Antes disso passei por DevOps, suporte e redes. Curso Sistemas para Internet na 
 
 ## Projetos em destaque
 
+### Públicos
+
 | Projeto | O que é | Tecnologias |
 |---|---|---|
+| [**GigaDock**](https://github.com/Contagiovaneines/GigaDock) | Dock para Windows, com versão Linux em beta: ambientes, widgets, temas e testes automatizados. Código aberto (MIT). | C#, .NET 10, WPF, Avalonia |
+| [**Escala IEAD**](https://github.com/Contagiovaneines/Escala-iead) | Escalas das equipes da igreja, com níveis de acesso, convites, trocas e testes automatizados. Feito com apoio do Claude Code. [Ver no ar](https://escala-iead.vercel.app/) | JavaScript, Node.js, PostgreSQL |
 | [**Sistema de Orçamentos**](https://github.com/Contagiovaneines/orcamento-system) | TCC da Kaspper Academy, feito em equipe. Trabalhei no front-end, que consome uma API em Java com Spring Boot. | Angular 17, TypeScript, Bootstrap |
 | [**SisApp**](https://github.com/Contagiovaneines/SisApp) | Projeto de estudo: cadastro, listagem, edição e exclusão de funcionários. | Java, Spring Boot, JPA, Thymeleaf, MySQL |
-| [**Escala IEAD**](https://github.com/Contagiovaneines/Escala-iead) | Escalas das equipes da igreja, com níveis de acesso, convites, trocas e testes automatizados. Feito com apoio do Claude Code. [Ver no ar](https://escala-iead.vercel.app/) | JavaScript, Node.js, PostgreSQL |
-| [**EBD Digital**](https://github.com/Contagiovaneines/Sistema-Ebd) | Gestão de escola bíblica: alunos, chamada, finanças e relatórios. Funciona em modo demonstração. | React, TypeScript, Tailwind, Supabase |
-| **UMADEC Solidária** (código privado) | Doação de alimentos para o retiro de jovens, com reserva sem cadastro e painel para líderes. | Next.js, TypeScript, Supabase |
-| **Elite App** (código privado) | Treino e nutrição no celular, com plano personalizado e cronômetro. | React, TypeScript, Tailwind, Supabase |
+| [**OBS Remote**](https://github.com/Contagiovaneines/controle-obs) | Controle do OBS Studio pelo navegador do celular: cenas, áudio e transmissão em tempo real. | React, JavaScript, WebSocket |
 | [**Silêncio**](https://github.com/Contagiovaneines/silencio-mobile) | Jogo de investigação para Android, em desenvolvimento, com duas fases jogáveis. | Flutter, Dart, Flame |
+
+### Privados
+
+O código destes não é público.
+
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| **EMADEC** | Gestão de escola de música: alunos, turmas, matrículas, chamada e notas, com telas para diretor, professor e TI. | React, TypeScript, Supabase |
+| **Retiro Jovem** | Inscrição individual ou familiar, doações com QR Code PIX e painel administrativo. | React, TypeScript, Tailwind, Supabase |
+| **UMADEC Solidária** | Doação de alimentos para o retiro de jovens, com reserva sem cadastro e painel para líderes. | Next.js, TypeScript, Supabase |
+| **Elite App** | Treino e nutrição, com plano personalizado e cronômetro. Tem versão web e versão em Flutter. | React, TypeScript, Flutter, Supabase |
 
 ## O que eu uso
 
